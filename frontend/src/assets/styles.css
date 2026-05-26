@@ -1,0 +1,53 @@
+:root {
+  --color-primary: #2c3e50;
+  --color-secondary: #585e5f;
+
+  --color-success: #27ae60;
+  --color-danger: #c0392b;
+  --color-warning: #f39c12;
+  --color-info: #2980b9;
+
+  --color-bg: #ffefd4;
+  --color-surface: #cdfcf7;
+  --color-border: #dcdcdc;
+
+  --color-text: #000000;
+  --color-text-muted: #8a8d8d;
+
+  --color-accent: #8e44ad;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+}
+
+.btn-success {
+  background-color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.btn-outline-primary {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.card {
+  background-color: var(--color-surface);
+  border-radius: 12px;
+}
+
+.form-control,
+.form-select {
+    border-width: 2px;
+    border-color: var(--color-bg);
+}

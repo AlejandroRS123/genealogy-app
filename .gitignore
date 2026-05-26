@@ -1,0 +1,75 @@
+# ==========================================
+#  DEPENDENCIAS (Node.js / Vue)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ==========================================
+# 🔐 ENTORNO Y SECRETOS (IMPORTANTE)
+# ==========================================
+# Archivos .env (donde guardas contraseñas de Neo4j, puertos, etc.)
+.env
+.env.local
+.env.*.local
+
+# Archivos de configuración que puedan tener credenciales
+config.js
+credentials.json
+
+# ==========================================
+# 📦 COMPILACIÓN Y DISTRIBUCIÓN (Vue)
+# ==========================================
+# La carpeta dist es el resultado de 'npm run build'
+dist/
+build/
+.cache/
+
+# ==========================================
+#  SISTEMA OPERATIVO Y EDITORES
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs y Editores
+.vscode/          # Configuraciones locales de VS Code
+.idea/            # Configuraciones de WebStorm/IntelliJ
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ==========================================
+# 🗄️ BASE DE DATOS (Neo4j Local/Docker)
+# ==========================================
+# Si corres Neo4j con Docker y montas volúmenes locales,
+# ignora estas carpetas para no subir tu base de datos al repo.
+neo4j_data/
+neo4j_logs/
+neo4j_import/
+neo4j_plugins/
+neo4j_conf/
+databases/
+
+# ==========================================
+# 🧪 TESTS Y COBERTURA
+# ==========================================
+coverage/
+.nyc_output/
+
+# ==========================================
+# 🐳 DOCKER
+# ==========================================
+# Archigos de docker-compose si contienen overrides locales
+docker-compose.override.yml
