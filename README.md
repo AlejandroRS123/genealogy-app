@@ -96,7 +96,7 @@ Frontend:
 cd ../frontend
 npm run dev
 ```
-## 📘 Usage Guide
+## 📘 Usage
 
 ### Step 1: Add Data via Forms
 
@@ -108,7 +108,11 @@ npm run dev
    - 💍 **Create Marriages** (select two persons, optionally add date/place)
    - 📄 **Attach Documents** (optional metadata)
 
-> 🔄 *Thanks to reactive state management (Pinia), newly added entries instantly appear in dropdown selects and lists without requiring a page refresh.*
+<p align="center">
+  <img src="./screenshots/form-1.png" width="250"/>
+  <img src="./screenshots/form-2.png" width="250"/>
+  <img src="./screenshots/form-3.png" width="250"/>
+</p>
 
 ### Step 2: Visualize the Family Tree
 
@@ -119,6 +123,10 @@ npm run dev
    - 💍 **Marriage nodes** centered between spouses
    - ➡️ **Directed edges** showing parent-child & marital links
 4. Use the **mouse wheel** to zoom and **click & drag** to pan the canvas.
+
+<p align="center">
+  <img src="./screenshots/tree.png" width="600"/>
+</p>
 
 ---
 
